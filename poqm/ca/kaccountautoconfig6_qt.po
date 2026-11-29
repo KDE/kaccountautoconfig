@@ -1,0 +1,49 @@
+# Translation of kaccountautoconfig6_qt.po to Catalan
+# Copyright (C) 2026 This_file_is_part_of_KDE
+# This file is distributed under the license LGPL version 2.1 or
+# version 3 or later versions approved by the membership of KDE e.V.
+#
+# SPDX-FileCopyrightText: 2026 Josep M. Ferrer <txemaq@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kaccountautoconfig\n"
+"PO-Revision-Date: 2026-11-28 09:35+0100\n"
+"Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
+"Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
+"Language: ca\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#: lib/emailproviderlookupjob.cpp:37
+msgctxt "LookupEmailProviderJob|"
+msgid "Email provider lookup couldn't resolve any configuration"
+msgstr "La cerca del proveïdor de correu no ha pogut resoldre cap configuració"
+
+#: lib/ispdbproviderlookupjob.cpp:39
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup configuration is invalid"
+msgstr "La configuració de cerca del proveïdor ISPDB no és vàlida"
+
+#: lib/ispdbproviderlookupjob.cpp:55
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup couldn't find configuration"
+msgstr "La cerca del proveïdor ISPDB no ha pogut trobar la configuració"
+
+#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+msgctxt "MXProviderLookupJob|"
+msgid "DNS Lookup failed"
+msgstr "Ha fallat la cerca de DNS"
+
+#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+msgctxt "MXProviderLookupJob|"
+msgid "No MX record found"
+msgstr "No s'ha trobat el registre MX"
+
+#: lib/mxproviderlookupjob.cpp:122
+msgctxt "MXProviderLookupJob|"
+msgid "MX provider lookup couldn't resolve any configuration"
+msgstr "La cerca del proveïdor MX no ha pogut resoldre cap configuració"
