@@ -13,6 +13,8 @@
 
 #include "kaccountautoconfig_debug.h"
 
+using namespace Qt::StringLiterals;
+
 LocalFileProviderLookupJob::LocalFileProviderLookupJob(const QString &email, QObject *parent)
     : LookupProviderJobBase(email, parent)
 {
@@ -23,9 +25,10 @@ LocalFileProviderLookupJob::~LocalFileProviderLookupJob() = default;
 void LocalFileProviderLookupJob::lookup()
 {
     // configuration file should be in a isp directory according to the rfc
-    const auto subPath = QStringLiteral("/isp/") + m_emailDomain + QStringLiteral(".xml");
+    const auto subPath = QString("/isp/"_L1 + m_emailDomain + ".xml"_L1);
 
-    for (const auto &dir : QStandardPaths::standardLocations(QStandardPaths::ConfigLocation)) {
+    const auto dirs = QStandardPaths::standardLocations(QStandardPaths::ConfigLocation);
+    for (const auto &dir : dirs) {
         if (lookupFile(dir + subPath) == NoError) {
             emitResult();
             return;

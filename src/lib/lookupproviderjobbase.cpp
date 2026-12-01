@@ -44,9 +44,9 @@ std::optional<AutoConfigParser::ClientConfig> LookupProviderJobBase::parse(QIODe
 
 LookupProviderJobBase::LookupProviderJobBase(const QString &email, QNetworkAccessManager *networkAccessManager, QObject *parent)
     : KJob(parent)
-    , m_networkAccessManager(networkAccessManager)
     , m_email(email)
     , m_emailDomain(email.split(u'@').last())
+    , m_networkAccessManager(networkAccessManager)
 {
     addPlaceHolderSubstitution(QStringLiteral("EMAILDOMAIN"), m_emailDomain);
     addPlaceHolderSubstitution(QStringLiteral("EMAILADDRESS"), m_email);

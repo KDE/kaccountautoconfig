@@ -210,7 +210,6 @@ std::optional<EmailProvider> parseEmailProvider(QXmlStreamReader &xml, QList<Ser
         } else if (xml.name() == QLatin1StringView("documentation")) {
             emailProvider.documentations.append(parseDocumentation(xml));
         } else if (xml.name() == QLatin1StringView("incomingServer") || xml.name() == QLatin1StringView("outgoingServer")) {
-            const auto protocol = xml.attributes().value(QLatin1StringView("type")).toString();
             auto res = parseServer(xml);
             if (!res) {
                 return {};
@@ -247,7 +246,6 @@ std::optional<ClientConfig> parseClientConfig(QXmlStreamReader &xml)
             clientConfig.emailProvider = *res;
         } else if (std::ranges::find(serviceTags, xml.name().toString()) != serviceTags.end()) {
             if (xml.attributes().hasAttribute(QLatin1StringView("type"))) {
-                const auto protocol = xml.attributes().value(QLatin1StringView("type")).toString();
                 auto res = parseServer(xml);
                 if (!res) {
                     return {};
