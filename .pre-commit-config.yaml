@@ -5,7 +5,7 @@
 
 default_language_version:
   node: system
-exclude: (^po/|.desktop|Messages.sh)
+exclude: (^poqm/|.desktop|Messages.sh)
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
@@ -67,4 +67,3 @@ repos:
     rev: v6.2.0
     hooks:
       - id: reuse-lint-file
-        exclude: autotests/data/*
