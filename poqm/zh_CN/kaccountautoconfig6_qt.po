@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: kdeorg\n"
+"PO-Revision-Date: 2026-12-01 16:27\n"
+"Language-Team: Chinese Simplified\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-File: /kf6-trunk/messages/kaccountautoconfig/"
+"kaccountautoconfig6_qt.pot\n"
+"X-Crowdin-File-ID: 60731\n"
+
+#: lib/emailproviderlookupjob.cpp:37
+msgctxt "LookupEmailProviderJob|"
+msgid "Email provider lookup couldn't resolve any configuration"
+msgstr "电子邮件提供商查找无法解析任何配置"
+
+#: lib/ispdbproviderlookupjob.cpp:39
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup configuration is invalid"
+msgstr "ISPDB 提供商查询配置无效"
+
+#: lib/ispdbproviderlookupjob.cpp:55
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup couldn't find configuration"
+msgstr "ISPDB 提供商查找无法找到任何配置"
+
+#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+msgctxt "MXProviderLookupJob|"
+msgid "DNS Lookup failed"
+msgstr "DNS 解析失败"
+
+#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+msgctxt "MXProviderLookupJob|"
+msgid "No MX record found"
+msgstr "没有找到 MX 记录"
+
+#: lib/mxproviderlookupjob.cpp:122
+msgctxt "MXProviderLookupJob|"
+msgid "MX provider lookup couldn't resolve any configuration"
+msgstr "MX 提供商查找无法解析任何配置"
