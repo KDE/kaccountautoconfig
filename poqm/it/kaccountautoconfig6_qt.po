@@ -1,0 +1,50 @@
+# SPDX-FileCopyrightText: 2026 Vincenzo Reale <smart2128vr@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"PO-Revision-Date: 2026-12-01 10:57+0100\n"
+"Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
+"Language-Team: Italian <kde-i18n-it@kde.org>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+"X-Qt-Contexts: true\n"
+
+#: lib/emailproviderlookupjob.cpp:37
+msgctxt "LookupEmailProviderJob|"
+msgid "Email provider lookup couldn't resolve any configuration"
+msgstr ""
+"La ricerca del fornitore di posta elettronica non ha permesso di determinare "
+"alcuna configurazione"
+
+#: lib/ispdbproviderlookupjob.cpp:39
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup configuration is invalid"
+msgstr "La configurazione di ricerca del fornitore ISPDB non è valida"
+
+#: lib/ispdbproviderlookupjob.cpp:55
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup couldn't find configuration"
+msgstr ""
+"La ricerca del fornitore nell'ISPDB non ha consentito di trovare una "
+"configurazione"
+
+#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+msgctxt "MXProviderLookupJob|"
+msgid "DNS Lookup failed"
+msgstr "Risoluzione DNS non riuscita"
+
+#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+msgctxt "MXProviderLookupJob|"
+msgid "No MX record found"
+msgstr "Nessun record MX trovato"
+
+#: lib/mxproviderlookupjob.cpp:122
+msgctxt "MXProviderLookupJob|"
+msgid "MX provider lookup couldn't resolve any configuration"
+msgstr ""
+"La ricerca del fornitore MX non ha permesso di individuare alcuna "
+"configurazione"

@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"PO-Revision-Date: 2026-12-02 17:32+0900\n"
+"Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
+"Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Qt-Contexts: true\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Lokalize 27.03.70\n"
+
+#: lib/emailproviderlookupjob.cpp:37
+msgctxt "LookupEmailProviderJob|"
+msgid "Email provider lookup couldn't resolve any configuration"
+msgstr "電子郵件提供者查找時無法解析任何設定"
+
+#: lib/ispdbproviderlookupjob.cpp:39
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup configuration is invalid"
+msgstr "ISPDB 提供者查找設定是無效的"
+
+#: lib/ispdbproviderlookupjob.cpp:55
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup couldn't find configuration"
+msgstr "ISPDB 提供者查找時找不到設定"
+
+#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+msgctxt "MXProviderLookupJob|"
+msgid "DNS Lookup failed"
+msgstr "DNS 查找失敗"
+
+#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+msgctxt "MXProviderLookupJob|"
+msgid "No MX record found"
+msgstr "找不到 MX 紀錄"
+
+#: lib/mxproviderlookupjob.cpp:122
+msgctxt "MXProviderLookupJob|"
+msgid "MX provider lookup couldn't resolve any configuration"
+msgstr "MX 提供者查找時無法解析任何設定"
