@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 Tommi Nieminen <translator@legisign.org>
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"PO-Revision-Date: 2026-11-29 21:40+0200\n"
+"Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
+"Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
+"Language: fi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+"X-Qt-Contexts: true\n"
+
+#: lib/emailproviderlookupjob.cpp:37
+msgctxt "LookupEmailProviderJob|"
+msgid "Email provider lookup couldn't resolve any configuration"
+msgstr "Sähköpostintarjoaja haku ei voinut ratkaista määrityksiä"
+
+#: lib/ispdbproviderlookupjob.cpp:39
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup configuration is invalid"
+msgstr "ISPDB-tarjoajahakumääritys on virheellinen"
+
+#: lib/ispdbproviderlookupjob.cpp:55
+msgctxt "IspdbProviderLookupJob|"
+msgid "ISPDB provider lookup couldn't find configuration"
+msgstr "ISPDB-tarjoajahaku ei löytänyt määritystä"
+
+#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+msgctxt "MXProviderLookupJob|"
+msgid "DNS Lookup failed"
+msgstr "DNS-haku epäonnistui"
+
+#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+msgctxt "MXProviderLookupJob|"
+msgid "No MX record found"
+msgstr "MX-tietuetta ei löytynyt"
+
+#: lib/mxproviderlookupjob.cpp:122
+msgctxt "MXProviderLookupJob|"
+msgid "MX provider lookup couldn't resolve any configuration"
+msgstr "MX-tarjoajahaku ei voinut ratkaista määrityksiä"
