@@ -75,6 +75,8 @@ void StubNetworkAccessManager::addResponse(const Response &response)
 
 QNetworkReply *StubNetworkAccessManager::createRequest(Operation op, const QNetworkRequest &req, QIODevice *outgoingData)
 {
+    Q_UNUSED(op);
+    Q_UNUSED(outgoingData);
     const QString url = req.url().toString();
     if (m_responses.contains(url)) {
         const auto r = m_responses.find(url);

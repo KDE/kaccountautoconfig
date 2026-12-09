@@ -28,8 +28,8 @@ private Q_SLOTS:
                 {.id = "example.com"_L1,
                  .domains =
                      {
-                         {.path = "example.com"_L1},
-                         {.path = "example.net"_L1},
+                         {.purpose = {}, .path = "example.com"_L1},
+                         {.purpose = {}, .path = "example.net"_L1},
                      },
                  .displayName = "Google Workspace"_L1,
                  .displayShortName = "GMail"_L1,
@@ -39,7 +39,8 @@ private Q_SLOTS:
             .servers ={
                 {
                     .type = "imap"_L1,
-                    .authentications = {{.method = "password-cleartext"_L1}},
+                    .url = {},
+                    .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
                     .hostname = "imap.example.com"_L1,
                     .port = 993,
@@ -47,7 +48,8 @@ private Q_SLOTS:
                 },
                 {
                     .type = "pop3"_L1,
-                    .authentications = {{.method = "password-cleartext"_L1}},
+                    .url = {},
+                    .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
                     .hostname = "pop.example.com"_L1,
                     .port = 995,
@@ -55,7 +57,8 @@ private Q_SLOTS:
                 },
                 {
                     .type = "smtp"_L1,
-                    .authentications = {{.method = "password-cleartext"_L1}},
+                    .url = {},
+                    .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
                     .hostname = "smtp.googlemail.com"_L1,
                     .port = 587,
@@ -64,48 +67,70 @@ private Q_SLOTS:
                 {
                     .type = "jmap"_L1,
                     .url = QUrl("https://jmap.example.com"_L1),
-                    .authentications = {{.method = "OAuth2"_L1}},
+                    .authentications = {{.system = {}, .method = "OAuth2"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 },
                 {
                     .type = "ews"_L1,
                     .url = QUrl("https://mail.example.com/EWS/Exchange.asmx"_L1),
                     .authentications = {{.system = "http"_L1, .method = "Basic"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 },
                 {
                     .type = "activesync"_L1,
                     .url = QUrl("https://mail.example.com/Microsoft-Server-ActiveSync"_L1),
-                    .authentications = {{.method = "OAuth2"_L1}},
+                    .authentications = {{.system = {}, .method = "OAuth2"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 },
                 {
                     .type = "carddav"_L1,
                     .url = QUrl("https://contacts.example.com/remote.php/dav"_L1),
                     .authentications = {{.system = "http"_L1, .method = "Basic"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 },
                 {
                     .type = "caldav"_L1,
                     .url = QUrl("https://calendar.example.com/remote.php/dav"_L1),
                     .authentications = {{.system = "http"_L1, .method = "Basic"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 },
                 {
                     .type = "webdav"_L1,
                     .url = QUrl("https://share.example.com/remote.php/dav"_L1),
                     .authentications = {{.system = "http"_L1, .method = "Basic"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 },
                 {
                     .type = "xmpp"_L1,
                     .url = QUrl("wss://example.com:5281/xmpp-websocket"_L1),
                     .authentications = {{.system = "http"_L1, .method = "Basic"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 },
                 {
                     .type = "xmpp"_L1,
-                    .authentications = {{.method = "password-cleartext"_L1}},
+                    .url = {},
+                    .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                     .username = "%EMAILADDRESS%"_L1,
                     .hostname = "xmpp.example.com"_L1,
                     .port = 5223,
@@ -114,8 +139,11 @@ private Q_SLOTS:
                 {
                     .type = "opentalk"_L1,
                     .url = QUrl("https://talk.example.com/login"_L1),
-                    .authentications = {{.method = "OAuth2"_L1}},
-                     .username = "%EMAILADDRESS%"_L1,
+                    .authentications = {{.system = {}, .method = "OAuth2"_L1}},
+                    .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 }
             },
             .oAuth2 =
@@ -139,18 +167,20 @@ private Q_SLOTS:
                         .id = "googlemail.com"_L1,
                         .domains =
                             {
-                                {.path = "gmail.com"_L1},
-                                {.path = "googlemail.com"_L1},
-                                {.path = "google.com"_L1},
-                                {.path = "jazztel.es"_L1},
+                                {.purpose = {}, .path = "gmail.com"_L1},
+                                {.purpose = {}, .path = "googlemail.com"_L1},
+                                {.purpose = {}, .path = "google.com"_L1},
+                                {.purpose = {}, .path = "jazztel.es"_L1},
                             },
                         .displayName = "Google Mail"_L1,
                         .displayShortName = "GMail"_L1,
+                        .documentations = {},
                     },
                 .servers = {
                     {
                         .type = "imap"_L1,
-                        .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                        .url = {},
+                        .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                         .username = "%EMAILADDRESS%"_L1,
                         .hostname = "imap.gmail.com"_L1,
                         .port = 993,
@@ -158,7 +188,8 @@ private Q_SLOTS:
                     },
                     {
                         .type = "pop3"_L1,
-                        .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                        .url = {},
+                        .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                         .username = "%EMAILADDRESS%"_L1,
                         .hostname = "pop.gmail.com"_L1,
                         .port = 995,
@@ -166,31 +197,43 @@ private Q_SLOTS:
                     },
                     {
                         .type = "smtp"_L1,
-                        .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                        .url = {},
+                        .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                         .username = "%EMAILADDRESS%"_L1,
                         .hostname = "smtp.gmail.com"_L1,
                         .port = 465,
                         .socketType = "SSL"_L1,
                     },
-                }
+                },
+                .oAuth2 = {},
+                .clientConfigUpdate = {},
             };
 
         QTest::newRow("special_urls.xml")<< QStringLiteral("special_urls.xml") << ClientConfig{
             .version="1.2"_L1,
+            .emailProvider = {},
             .servers = {
                 {
                     .type = "carddav"_L1,
                     .url = QUrl("https://contacts.example.com/remote.php/Distributed Authoring and Versioning!"_L1),
-                    .authentications = {{.method = "basic"_L1}},
-                    .username = "%EMAILADDRESS%"_L1
+                    .authentications = {{.system = {}, .method = "basic"_L1}},
+                    .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 },
                 {
                     .type = "caldav"_L1,
                     .url = QUrl("https://calendar.example.com/remote.php/Distributed%20Authoring%20and%20Versioning%21"_L1),
-                    .authentications = {{.method = "basic"_L1}},
-                    .username = "%EMAILADDRESS%"_L1
+                    .authentications = {{.system = {}, .method = "basic"_L1}},
+                    .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
                 },
-            }
+            },
+            .oAuth2 = {},
+            .clientConfigUpdate = {},
         };
 
         // clang-format on
@@ -198,8 +241,8 @@ private Q_SLOTS:
 
     void test_successes()
     {
-        QFETCH(QString, xmlName);
-        QFETCH(ClientConfig, expectedConfig);
+        QFETCH(const QString, xmlName);
+        QFETCH(const ClientConfig, expectedConfig);
         QFile file(QDir(QString::fromLatin1(TEST_DATA_DIR)).filePath(xmlName));
         QVERIFY(file.open(QIODevice::ReadOnly));
         const auto actual = parse(&file);
@@ -234,7 +277,7 @@ private Q_SLOTS:
 
     void test_failures()
     {
-        QFETCH(QString, xmlName);
+        QFETCH(const QString, xmlName);
         QFile file(QDir(QString::fromLatin1(TEST_DATA_DIR)).filePath(xmlName));
         QVERIFY(file.open(QIODevice::ReadOnly));
         const auto res = parse(&file);

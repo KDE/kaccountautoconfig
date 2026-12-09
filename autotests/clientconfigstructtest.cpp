@@ -98,7 +98,7 @@ private Q_SLOTS:
         const auto controlAuthentication = Authentication{.system = "http"_L1, .method = "Basic"_L1};
 
         QCOMPARE((Authentication{.system = "http"_L1, .method = "Basic"_L1}), controlAuthentication);
-        QCOMPARE_NE((Authentication{.method = "Basic"_L1}), controlAuthentication);
+        QCOMPARE_NE((Authentication{.system = {}, .method = "Basic"_L1}), controlAuthentication);
         QCOMPARE_NE((Authentication{.system = "sasl"_L1, .method = "Basic"_L1}), controlAuthentication);
         QCOMPARE_NE((Authentication{.system = "http"_L1, .method = "OAuth2"_L1}), controlAuthentication);
     }
@@ -107,7 +107,8 @@ private Q_SLOTS:
     {
         const auto controlServer = Server{
             .type = "imap"_L1,
-            .authentications = {{.method = "password-cleartext"_L1}},
+            .url = {},
+            .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
             .username = "%EMAILADDRESS%"_L1,
             .hostname = "imap.example.com"_L1,
             .port = 993,
@@ -117,7 +118,8 @@ private Q_SLOTS:
         QCOMPARE(
             (Server{
                 .type = "imap"_L1,
-                .authentications = {{.method = "password-cleartext"_L1}},
+                .url = {},
+                .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                 .username = "%EMAILADDRESS%"_L1,
                 .hostname = "imap.example.com"_L1,
                 .port = 993,
@@ -130,7 +132,8 @@ private Q_SLOTS:
         QCOMPARE_NE(
             (Server{
                 .type = "unk"_L1,
-                .authentications = {{.method = "password-cleartext"_L1}},
+                .url = {},
+                .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                 .username = "%EMAILADDRESS%"_L1,
                 .hostname = "imap.example.com"_L1,
                 .port = 993,
@@ -143,6 +146,7 @@ private Q_SLOTS:
         QCOMPARE_NE(
             (Server{
                 .type = "imap"_L1,
+                .url = {},
                 .authentications = {},
                 .username = "%EMAILADDRESS%"_L1,
                 .hostname = "imap.example.com"_L1,
@@ -156,7 +160,8 @@ private Q_SLOTS:
         QCOMPARE_NE(
             (Server{
                 .type = "imap"_L1,
-                .authentications = {{.method = "password-cleartext"_L1}},
+                .url = {},
+                .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                 .username = "Konqi"_L1,
                 .hostname = "imap.example.com"_L1,
                 .port = 993,
@@ -169,7 +174,8 @@ private Q_SLOTS:
         QCOMPARE_NE(
             (Server{
                 .type = "imap"_L1,
-                .authentications = {{.method = "password-cleartext"_L1}},
+                .url = {},
+                .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                 .username = "%EMAILADDRESS%"_L1,
                 .hostname = "example.com"_L1,
                 .port = 993,
@@ -182,7 +188,8 @@ private Q_SLOTS:
         QCOMPARE_NE(
             (Server{
                 .type = "imap"_L1,
-                .authentications = {{.method = "password-cleartext"_L1}},
+                .url = {},
+                .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                 .username = "%EMAILADDRESS%"_L1,
                 .hostname = "imap.example.com"_L1,
                 .port = 995,
@@ -195,7 +202,8 @@ private Q_SLOTS:
         QCOMPARE_NE(
             (Server{
                 .type = "imap"_L1,
-                .authentications = {{.method = "password-cleartext"_L1}},
+                .url = {},
+                .authentications = {{.system = {}, .method = "password-cleartext"_L1}},
                 .username = "%EMAILADDRESS%"_L1,
                 .hostname = "imap.example.com"_L1,
                 .port = 993,
@@ -211,8 +219,8 @@ private Q_SLOTS:
             .id = "example.com"_L1,
             .domains =
                 {
-                    {.path = "example.com"_L1},
-                    {.path = "example.net"_L1},
+                    {.purpose = {}, .path = "example.com"_L1},
+                    {.purpose = {}, .path = "example.net"_L1},
                 },
             .displayName = "Google Workspace"_L1,
             .displayShortName = "GMail"_L1,
@@ -227,8 +235,8 @@ private Q_SLOTS:
                 .id = "example.com"_L1,
                 .domains =
                     {
-                        {.path = "example.com"_L1},
-                        {.path = "example.net"_L1},
+                        {.purpose = {}, .path = "example.com"_L1},
+                        {.purpose = {}, .path = "example.net"_L1},
                     },
                 .displayName = "Google Workspace"_L1,
                 .displayShortName = "GMail"_L1,
@@ -245,8 +253,8 @@ private Q_SLOTS:
                 .id = "example.net"_L1,
                 .domains =
                     {
-                        {.path = "example.com"_L1},
-                        {.path = "example.net"_L1},
+                        {.purpose = {}, .path = "example.com"_L1},
+                        {.purpose = {}, .path = "example.net"_L1},
                     },
                 .displayName = "Google Workspace"_L1,
                 .displayShortName = "GMail"_L1,
@@ -263,9 +271,9 @@ private Q_SLOTS:
                 .id = "example.com"_L1,
                 .domains =
                     {
-                        {.path = "example.com"_L1},
-                        {.path = "example.net"_L1},
-                        {.path = "example.org"_L1},
+                        {.purpose = {}, .path = "example.com"_L1},
+                        {.purpose = {}, .path = "example.net"_L1},
+                        {.purpose = {}, .path = "example.org"_L1},
                     },
                 .displayName = "Google Workspace"_L1,
                 .displayShortName = "GMail"_L1,
@@ -282,8 +290,8 @@ private Q_SLOTS:
                 .id = "example.com"_L1,
                 .domains =
                     {
-                        {.path = "example.com"_L1},
-                        {.path = "example.net"_L1},
+                        {.purpose = {}, .path = "example.com"_L1},
+                        {.purpose = {}, .path = "example.net"_L1},
                     },
                 .displayName = "Google Work space"_L1,
                 .displayShortName = "GMail"_L1,
@@ -300,8 +308,8 @@ private Q_SLOTS:
                 .id = "example.com"_L1,
                 .domains =
                     {
-                        {.path = "example.com"_L1},
-                        {.path = "example.net"_L1},
+                        {.purpose = {}, .path = "example.com"_L1},
+                        {.purpose = {}, .path = "example.net"_L1},
                     },
                 .displayName = "Google Workspace"_L1,
                 .displayShortName = "eMail"_L1,
@@ -318,8 +326,8 @@ private Q_SLOTS:
                 .id = "example.com"_L1,
                 .domains =
                     {
-                        {.path = "example.com"_L1},
-                        {.path = "example.net"_L1},
+                        {.purpose = {}, .path = "example.com"_L1},
+                        {.purpose = {}, .path = "example.net"_L1},
                     },
                 .displayName = "Google Workspace"_L1,
                 .displayShortName = "GMail"_L1,
@@ -332,23 +340,26 @@ private Q_SLOTS:
     void test_clientConfig_equal_operator()
     {
         const auto controlClientConfig = ClientConfig{
+            .version = {},
             .emailProvider =
                 {
                     .id = "googlemail.com"_L1,
                     .domains =
                         {
-                            {.path = "gmail.com"_L1},
-                            {.path = "googlemail.com"_L1},
-                            {.path = "google.com"_L1},
-                            {.path = "jazztel.es"_L1},
+                            {.purpose = {}, .path = "gmail.com"_L1},
+                            {.purpose = {}, .path = "googlemail.com"_L1},
+                            {.purpose = {}, .path = "google.com"_L1},
+                            {.purpose = {}, .path = "jazztel.es"_L1},
                         },
                     .displayName = "Google Mail"_L1,
                     .displayShortName = "GMail"_L1,
+                    .documentations = {},
                 },
             .servers = {
                  {
                      .type = "imap"_L1,
-                     .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                     .url = {},
+                     .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                      .username = "%EMAILADDRESS%"_L1,
                      .hostname = "imap.gmail.com"_L1,
                      .port = 993,
@@ -356,35 +367,41 @@ private Q_SLOTS:
                  },
                  {
                      .type = "smtp"_L1,
-                     .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                     .url = {},
+                     .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                      .username = "%EMAILADDRESS%"_L1,
                      .hostname = "smtp.gmail.com"_L1,
                      .port = 465,
                      .socketType = "SSL"_L1,
                  },
-            }
+            },
+            .oAuth2 = {},
+            .clientConfigUpdate = {},
         };
 
         QCOMPARE(
             (ClientConfig{
+                .version = {},
                 .emailProvider =
                     {
                         .id = "googlemail.com"_L1,
                         .domains =
                             {
-                                {.path = "gmail.com"_L1},
-                                {.path = "googlemail.com"_L1},
-                                {.path = "google.com"_L1},
-                                {.path = "jazztel.es"_L1},
+                                {.purpose = {}, .path = "gmail.com"_L1},
+                                {.purpose = {}, .path = "googlemail.com"_L1},
+                                {.purpose = {}, .path = "google.com"_L1},
+                                {.purpose = {}, .path = "jazztel.es"_L1},
                             },
                         .displayName = "Google Mail"_L1,
                         .displayShortName = "GMail"_L1,
+                        .documentations = {},
                     },
                 .servers =
                     {
                          {
                              .type = "imap"_L1,
-                             .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                             .url = {},
+                             .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                              .username = "%EMAILADDRESS%"_L1,
                              .hostname = "imap.gmail.com"_L1,
                              .port = 993,
@@ -392,13 +409,16 @@ private Q_SLOTS:
                          },
                          {
                              .type = "smtp"_L1,
-                             .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                             .url = {},
+                             .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                              .username = "%EMAILADDRESS%"_L1,
                              .hostname = "smtp.gmail.com"_L1,
                              .port = 465,
                              .socketType = "SSL"_L1,
                          },
-                    }
+                    },
+                .oAuth2 = {},
+                .clientConfigUpdate = {},
             }),
             controlClientConfig
         );
@@ -406,24 +426,27 @@ private Q_SLOTS:
         // EmailProvider
         QCOMPARE_NE(
             (ClientConfig{
+                .version = {},
                 .emailProvider =
                     {
                         .id = "gmail.com"_L1,
                         .domains =
                             {
-                                {.path = "gmail.com"_L1},
-                                {.path = "googlemail.com"_L1},
-                                {.path = "google.com"_L1},
-                                {.path = "jazztel.es"_L1},
+                                {.purpose = {}, .path = "gmail.com"_L1},
+                                {.purpose = {}, .path = "googlemail.com"_L1},
+                                {.purpose = {}, .path = "google.com"_L1},
+                                {.purpose = {}, .path = "jazztel.es"_L1},
                             },
                         .displayName = "Google Mail"_L1,
                         .displayShortName = "GMail"_L1,
+                        .documentations = {},
                     },
                 .servers =
                     {
                          {
                              .type = "imap"_L1,
-                             .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                             .url = {},
+                             .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                              .username = "%EMAILADDRESS%"_L1,
                              .hostname = "imap.gmail.com"_L1,
                              .port = 993,
@@ -431,13 +454,16 @@ private Q_SLOTS:
                          },
                          {
                              .type = "smtp"_L1,
-                             .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                             .url = {},
+                             .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                              .username = "%EMAILADDRESS%"_L1,
                              .hostname = "smtp.gmail.com"_L1,
                              .port = 465,
                              .socketType = "SSL"_L1,
                          },
-                    }
+                    },
+                .oAuth2 = {},
+                .clientConfigUpdate = {},
             }),
             controlClientConfig
         );
@@ -445,24 +471,27 @@ private Q_SLOTS:
         // servers different value
         QCOMPARE_NE(
             (ClientConfig{
+                .version = {},
                 .emailProvider =
                     {
                         .id = "googlemail.com"_L1,
                         .domains =
                             {
-                                {.path = "gmail.com"_L1},
-                                {.path = "googlemail.com"_L1},
-                                {.path = "google.com"_L1},
-                                {.path = "jazztel.es"_L1},
+                                {.purpose = {}, .path = "gmail.com"_L1},
+                                {.purpose = {}, .path = "googlemail.com"_L1},
+                                {.purpose = {}, .path = "google.com"_L1},
+                                {.purpose = {}, .path = "jazztel.es"_L1},
                             },
                         .displayName = "Google Mail"_L1,
                         .displayShortName = "GMail"_L1,
+                        .documentations = {},
                     },
                 .servers =
                     {
                          {
                              .type = "pop3"_L1,
-                             .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                             .url = {},
+                             .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                              .username = "%EMAILADDRESS%"_L1,
                              .hostname = "imap.gmail.com"_L1,
                              .port = 993,
@@ -470,13 +499,16 @@ private Q_SLOTS:
                          },
                          {
                              .type = "smtp"_L1,
-                             .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                             .url = {},
+                             .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                              .username = "%EMAILADDRESS%"_L1,
                              .hostname = "smtp.gmail.com"_L1,
                              .port = 465,
                              .socketType = "SSL"_L1,
                          },
-                    }
+                    },
+                .oAuth2 = {},
+                .clientConfigUpdate = {},
             }),
             controlClientConfig
         );
@@ -484,25 +516,28 @@ private Q_SLOTS:
         // servers bigger map
         QCOMPARE_NE(
             (ClientConfig{
+                .version = {},
                 .emailProvider =
                     {
                         .id = "googlemail.com"_L1,
                         .domains =
                             {
-                                {.path = "gmail.com"_L1},
-                                {.path = "googlemail.com"_L1},
-                                {.path = "google.com"_L1},
-                                {.path = "jazztel.es"_L1},
+                                {.purpose = {}, .path = "gmail.com"_L1},
+                                {.purpose = {}, .path = "googlemail.com"_L1},
+                                {.purpose = {}, .path = "google.com"_L1},
+                                {.purpose = {}, .path = "jazztel.es"_L1},
                             },
                         .displayName = "Google Mail"_L1,
                         .displayShortName = "GMail"_L1,
+                        .documentations = {},
                     },
                 .servers =
                     {
                         {},
                          {
                              .type = "imap"_L1,
-                             .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                             .url = {},
+                             .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                              .username = "%EMAILADDRESS%"_L1,
                              .hostname = "imap.gmail.com"_L1,
                              .port = 993,
@@ -510,13 +545,16 @@ private Q_SLOTS:
                          },
                          {
                              .type = "smtp"_L1,
-                             .authentications = {{.method = "OAuth2"_L1}, {.method = "password-cleartext"_L1}},
+                             .url = {},
+                             .authentications = {{.system = {}, .method = "OAuth2"_L1}, {.system = {}, .method = "password-cleartext"_L1}},
                              .username = "%EMAILADDRESS%"_L1,
                              .hostname = "smtp.gmail.com"_L1,
                              .port = 465,
                              .socketType = "SSL"_L1,
                          },
-                    }
+                    },
+                .oAuth2 = {},
+                .clientConfigUpdate = {},
             }),
             controlClientConfig
         );
