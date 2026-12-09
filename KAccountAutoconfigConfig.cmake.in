@@ -6,7 +6,7 @@
 include(CMakeFindDependencyMacro)
 find_dependency(
     KF6CoreAddons
-    "@KF_MIN_VERSION@"
+    "@KF_DEP_VERSION@"
 )
 
 include("${CMAKE_CURRENT_LIST_DIR}/KF6AccountAutoconfigTargets.cmake")
