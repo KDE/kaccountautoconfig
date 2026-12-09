@@ -135,7 +135,7 @@ void MXProviderLookupJob::handleServerRequest(const QUrl &url)
     const QNetworkRequest request(url);
     auto reply = m_networkAccessManager->get(request);
 
-    connect(reply, &QNetworkReply::finished, reply, [reply, url, this] {
+    connect(reply, &QNetworkReply::finished, this, [reply, url, this] {
         // error will be handled by errorOccurred signal
         if (reply->error() != QNetworkReply::NoError) {
             return;
@@ -154,7 +154,7 @@ void MXProviderLookupJob::handleServerRequest(const QUrl &url)
         reply->deleteLater();
     });
 
-    connect(reply, &QNetworkReply::errorOccurred, reply, [reply, url, this] {
+    connect(reply, &QNetworkReply::errorOccurred, this, [reply, url, this] {
         qCWarning(KACCOUNTAUTOCONFIG_LOG) << "Configuration not found for url" << url << "with error code" << reply->errorString();
         reply->deleteLater();
         tryNextMXProvider();
