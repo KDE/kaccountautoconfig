@@ -236,6 +236,24 @@ private Q_SLOTS:
             .clientConfigUpdate = {},
         };
 
+        QTest::newRow("client_config_update_first.xml")<< QStringLiteral("client_config_update_first.xml") << ClientConfig{
+            .version="1.2"_L1,
+            .emailProvider = {},
+            .servers = {
+                {
+                    .type = "carddav"_L1,
+                    .url = QUrl("https://contacts.example.com/remote.php/dav"_L1),
+                    .authentications = {{.system = {}, .method = "basic"_L1}},
+                    .username = "%EMAILADDRESS%"_L1,
+                    .hostname = {},
+                    .port = 0,
+                    .socketType = {},
+                },
+            },
+            .oAuth2 = {},
+            .clientConfigUpdate = QUrl("https://www.example.com/config/mail.xml"_L1),
+        };
+
         // clang-format on
     }
 
@@ -247,7 +265,12 @@ private Q_SLOTS:
         QVERIFY(file.open(QIODevice::ReadOnly));
         const auto actual = parse(&file);
         QVERIFY(actual);
-        QVERIFY(*actual == expectedConfig);
+        const bool configEqual = *actual == expectedConfig;
+        if (!configEqual) {
+            qDebug() << "actual:" << *actual;
+            qDebug() << "expectedConfig:" << expectedConfig;
+        }
+        QVERIFY(configEqual);
     }
 
     void test_failures_data()

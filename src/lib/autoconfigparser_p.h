@@ -16,6 +16,7 @@
 
 class QIODevice;
 
+class QDebug;
 namespace AutoConfigParser
 {
 struct Documentation {
@@ -88,3 +89,10 @@ std::optional<ClientConfig> parse(QIODevice *doc);
 };
 
 Q_DECLARE_METATYPE(AutoConfigParser::ClientConfig)
+QDebug operator<<(QDebug debug, const AutoConfigParser::Documentation &documentation);
+QDebug operator<<(QDebug debug, const AutoConfigParser::Authentication &authentication);
+QDebug operator<<(QDebug debug, const AutoConfigParser::Server &server);
+QDebug operator<<(QDebug debug, const AutoConfigParser::Domain &domain);
+QDebug operator<<(QDebug debug, const AutoConfigParser::OAuth2 &oAuth2);
+QDebug operator<<(QDebug debug, const AutoConfigParser::EmailProvider &emailProvider);
+QDebug operator<<(QDebug debug, const AutoConfigParser::ClientConfig &clientConfig);

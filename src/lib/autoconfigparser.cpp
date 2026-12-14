@@ -6,6 +6,7 @@
 
 #include "autoconfigparser_p.h"
 #include "kaccountautoconfig_debug.h"
+#include <QDebug>
 #include <QXmlStreamReader>
 
 #include <algorithm>
@@ -267,6 +268,7 @@ std::optional<ClientConfig> parseClientConfig(QXmlStreamReader &xml)
             if (xml.attributes().hasAttribute(QLatin1StringView("url"))) {
                 clientConfig.clientConfigUpdate = QUrl(xml.attributes().value(QLatin1StringView("url")).toString());
             }
+            xml.skipCurrentElement();
         } else {
             xml.skipCurrentElement();
         }
@@ -301,4 +303,68 @@ std::optional<ClientConfig> AutoConfigParser::parse(QIODevice *doc)
         return {};
     }
     return res;
+}
+
+QDebug operator<<(QDebug d, const AutoConfigParser::Documentation &documentation)
+{
+    d.space() << "url:" << documentation.url;
+    d.space() << "descriptionByLanguage:" << documentation.descriptionByLanguage;
+    return d;
+}
+
+QDebug operator<<(QDebug d, const AutoConfigParser::Authentication &authentication)
+{
+    d.space() << "system:" << authentication.system;
+    d.space() << "method:" << authentication.method;
+    return d;
+}
+
+QDebug operator<<(QDebug d, const AutoConfigParser::Server &server)
+{
+    d.space() << "type:" << server.type;
+    d.space() << "url:" << server.url;
+    d.space() << "authentications:" << server.authentications;
+    d.space() << "username:" << server.username;
+    d.space() << "hostname:" << server.hostname;
+    d.space() << "port:" << server.port;
+    d.space() << "socketType:" << server.socketType;
+    return d;
+}
+
+QDebug operator<<(QDebug d, const AutoConfigParser::Domain &domain)
+{
+    d.space() << "purpose:" << domain.purpose;
+    d.space() << "path:" << domain.path;
+    return d;
+}
+
+QDebug operator<<(QDebug d, const AutoConfigParser::OAuth2 &oAuth2)
+{
+    d.space() << "authURL:" << oAuth2.authURL;
+    d.space() << "tokenURL:" << oAuth2.tokenURL;
+    d.space() << "issuer:" << oAuth2.issuer;
+    d.space() << "scope:" << oAuth2.scope;
+    d.space() << "clientID:" << oAuth2.clientID;
+    d.space() << "clientSecret:" << oAuth2.clientSecret;
+    return d;
+}
+
+QDebug operator<<(QDebug d, const AutoConfigParser::EmailProvider &emailProvider)
+{
+    d.space() << "id:" << emailProvider.id;
+    d.space() << "domains:" << emailProvider.domains;
+    d.space() << "displayName:" << emailProvider.displayName;
+    d.space() << "displayShortName:" << emailProvider.displayShortName;
+    d.space() << "documentations:" << emailProvider.documentations;
+    return d;
+}
+
+QDebug operator<<(QDebug d, const AutoConfigParser::ClientConfig &clientConfig)
+{
+    d.space() << "version:" << clientConfig.version;
+    d.space() << "emailProvider:" << clientConfig.emailProvider;
+    d.space() << "servers:" << clientConfig.servers;
+    d.space() << "oAuth2:" << clientConfig.oAuth2;
+    d.space() << "clientConfigUpdate:" << clientConfig.clientConfigUpdate;
+    return d;
 }
