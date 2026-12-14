@@ -9,7 +9,6 @@
 #include <QNetworkReply>
 #include <QUrl>
 #include <libpsl.h>
-#include <qloggingcategory.h>
 
 #include "kaccountautoconfig_debug.h"
 #include "kaccountautoconfigjob.h"

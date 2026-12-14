@@ -8,6 +8,8 @@
 
 #include <KCompositeJob>
 
+#include <memory>
+
 #include "kaccountautoconfigserver.h"
 
 #include <kaccountautoconfig_export.h>

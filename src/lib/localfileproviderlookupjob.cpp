@@ -6,10 +6,8 @@
 
 #include "localfileproviderlookupjob_p.h"
 
-#include <QUrl>
-#include <qfile.h>
-#include <qfileinfo.h>
-#include <qstandardpaths.h>
+#include <QFile>
+#include <QStandardPaths>
 
 #include "kaccountautoconfig_debug.h"
 

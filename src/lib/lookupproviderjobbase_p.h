@@ -7,12 +7,12 @@
 #pragma once
 #include <KJob>
 
-#include <qhash.h>
+#include <optional>
 
 #include "autoconfigparser_p.h"
 
 class QNetworkAccessManager;
-class QUrl;
+class QIODevice;
 
 /*!
  * \internal

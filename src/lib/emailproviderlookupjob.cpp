@@ -5,7 +5,9 @@
 */
 
 #include "emailproviderlookupjob_p.h"
+#include <QNetworkAccessManager>
 #include <QNetworkReply>
+#include <QNetworkRequest>
 
 #include "kaccountautoconfig_debug.h"
 

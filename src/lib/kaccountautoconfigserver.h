@@ -6,13 +6,14 @@
 
 #pragma once
 
-#include <QDebug>
+#include <QObject>
 #include <QSharedDataPointer>
 #include <QUrl>
 
 #include <kaccountautoconfig_export.h>
 
 class KAccountAutoconfigServerPrivate;
+class QDebug;
 
 /*!
  * \class KAccountAutoconfigServer

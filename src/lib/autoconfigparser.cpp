@@ -8,6 +8,9 @@
 #include "kaccountautoconfig_debug.h"
 #include <QXmlStreamReader>
 
+#include <algorithm>
+#include <array>
+
 using namespace AutoConfigParser;
 
 constexpr auto tcpBasedProtocols = std::to_array({

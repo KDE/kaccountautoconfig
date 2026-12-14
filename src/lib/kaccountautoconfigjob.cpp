@@ -10,7 +10,6 @@
 #include "autoconfigserverhelper_p.h"
 #include "emailproviderlookupjob_p.h"
 #include "ispdbproviderlookupjob_p.h"
-#include "kaccountautoconfigserver.h"
 #include "localfileproviderlookupjob_p.h"
 #include <QNetworkAccessManager>
 

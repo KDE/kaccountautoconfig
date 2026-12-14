@@ -7,8 +7,14 @@
 #pragma once
 
 #include <QHash>
+#include <QList>
+#include <QMetaType>
+#include <QString>
 #include <QUrl>
-#include <QXmlStreamReader>
+
+#include <optional>
+
+class QIODevice;
 
 namespace AutoConfigParser
 {

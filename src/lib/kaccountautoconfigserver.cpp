@@ -6,6 +6,8 @@
 
 #include "kaccountautoconfigserver.h"
 
+#include <QDebug>
+
 class KAccountAutoconfigServerPrivate : public QSharedData
 {
 public:

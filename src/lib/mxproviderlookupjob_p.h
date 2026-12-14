@@ -7,7 +7,7 @@
 
 #include "lookupproviderjobbase_p.h"
 
-#include <QDnsLookup>
+class QDnsLookup;
 
 class MXProviderLookupTest;
 class KAccountAutoconfigTest;
