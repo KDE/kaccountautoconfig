@@ -52,6 +52,11 @@ set(EXCLUDE_DEPRECATED_BEFORE_AND_AT
     "Control the range of deprecated API excluded from the build [default=0]."
 )
 
+ecm_set_disabled_deprecation_versions(
+    QT 6.12.0
+    KF 6.33.0
+)
+
 ecm_setup_version(PROJECT
     VARIABLE_PREFIX KACCOUNTAUTOCONFIG
     VERSION_HEADER "${CMAKE_CURRENT_BINARY_DIR}/src/kaccountautoconfig_version.h"
