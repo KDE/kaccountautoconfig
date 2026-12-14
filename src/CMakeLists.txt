@@ -66,7 +66,6 @@ ecm_generate_headers(KACCOUNTAUTOCONFIG_CamelCase_HEADERS
     HEADER_NAMES
     KAccountAutoconfigJob
     KAccountAutoconfigServer
-    PREFIX KAccountAutoconfig
     RELATIVE lib
     REQUIRED_HEADERS KACCOUNTAUTOCONFIG_HEADERS
 )
@@ -85,7 +84,7 @@ install(
         KF6AccountAutoconfig
     EXPORT KF6AccountAutoconfigTargets
     FILE_SET HEADERS
-        DESTINATION "${KDE_INSTALL_INCLUDEDIR}/KF6/KAccountAutoconfig/kaccountautoconfig/"
+        DESTINATION "${KDE_INSTALL_INCLUDEDIR}/KF6/KAccountAutoconfig/"
     ${KDE_INSTALL_TARGETS_DEFAULT_ARGS}
     COMPONENT Devel
 )

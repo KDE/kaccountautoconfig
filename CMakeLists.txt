@@ -68,7 +68,7 @@ install(
     FILES
         "${CMAKE_CURRENT_BINARY_DIR}/src/kaccountautoconfig_version.h"
         "${CMAKE_CURRENT_BINARY_DIR}/src/kaccountautoconfig_export.h"
-    DESTINATION "${KDE_INSTALL_INCLUDEDIR}/KF6/KAccountAutoconfig/kaccountautoconfig/"
+    DESTINATION "${KDE_INSTALL_INCLUDEDIR}/KF6/KAccountAutoconfig/"
     COMPONENT Devel
 )
 ecm_install_po_files_as_qm(poqm)

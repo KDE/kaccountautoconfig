@@ -9,7 +9,7 @@
 #include <QSignalSpy>
 #include <QStandardPaths>
 
-#include <kaccountautoconfig/kaccountautoconfigjob.h>
+#include <kaccountautoconfigjob.h>
 
 #include <QTest>
 
