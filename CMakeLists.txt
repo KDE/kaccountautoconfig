@@ -71,6 +71,7 @@ install(
     DESTINATION "${KDE_INSTALL_INCLUDEDIR}/KF6/KAccountAutoconfig/kaccountautoconfig/"
     COMPONENT Devel
 )
+ecm_install_po_files_as_qm(poqm)
 
 add_subdirectory(src)
 
