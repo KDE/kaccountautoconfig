@@ -41,7 +41,7 @@ include(ECMInstalledLibraryCheck)
 set(REQUIRED_QT_VERSION 6.10.0)
 find_package(Qt6Core ${REQUIRED_QT_VERSION} REQUIRED NO_MODULE)
 find_package(Qt6 ${REQUIRED_QT_VERSION} REQUIRED COMPONENTS Network)
-find_package(KF6CoreAddons ${KF_MIN_VERSION} CONFIG REQUIRED)
+find_package(KF6CoreAddons ${KF_DEP_VERSION} CONFIG REQUIRED)
 
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(Libpsl REQUIRED IMPORTED_TARGET libpsl)
