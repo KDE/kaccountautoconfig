@@ -31,7 +31,7 @@ public:
 
 private:
     size_t m_currentProvider = 0;
-    QDnsLookup *m_dnsLookup;
+    QDnsLookup *const m_dnsLookup;
 
     void lookup() override;
     void handleDummyNameServer();

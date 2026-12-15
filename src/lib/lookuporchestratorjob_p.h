@@ -36,7 +36,7 @@ protected:
 
 private:
     QString m_email;
-    QNetworkAccessManager *m_networkAccessManager;
+    QNetworkAccessManager *const m_networkAccessManager;
     int m_currentProviderIndex = 0;
     LookupProviderJobBase *m_providerJob;
 
