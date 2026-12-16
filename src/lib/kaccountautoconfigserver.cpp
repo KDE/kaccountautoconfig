@@ -12,7 +12,9 @@ class KAccountAutoconfigServerPrivate : public QSharedData
 {
 public:
     explicit KAccountAutoconfigServerPrivate(KAccountAutoconfigServer::Protocol protocol)
-        : m_protocol(protocol) { };
+        : m_protocol(protocol)
+    {
+    }
     QUrl m_url;
     KAccountAutoconfigServer::Protocol m_protocol;
     KAccountAutoconfigServer::AuthenticationType m_authenticationType = KAccountAutoconfigServer::UnknownAuthentication;

@@ -44,7 +44,7 @@ public:
         CalDAV,
         CardDAV
     };
-    Q_ENUM(Protocol);
+    Q_ENUM(Protocol)
 
     /*!
      * \enum KAccountAutoconfigServer::AuthenticationType
@@ -71,7 +71,7 @@ public:
         TlsClientCert,
         ClientIpAddress
     };
-    Q_ENUM(AuthenticationType);
+    Q_ENUM(AuthenticationType)
 
     /*!
      * \enum KAccountAutoconfigServer::SocketType
@@ -86,7 +86,7 @@ public:
         SSL,
         STARTTLS
     };
-    Q_ENUM(SocketType);
+    Q_ENUM(SocketType)
 
     /*!
      *
