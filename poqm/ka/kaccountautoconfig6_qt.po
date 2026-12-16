@@ -13,7 +13,7 @@ msgstr ""
 "X-Qt-Contexts: true\n"
 "X-Generator: Poedit 3.10\n"
 
-#: lib/emailproviderlookupjob.cpp:37
+#: lib/emailproviderlookupjob.cpp:39
 msgctxt "LookupEmailProviderJob|"
 msgid "Email provider lookup couldn't resolve any configuration"
 msgstr "ელფოსტოს მომწოდებლის ძებნამ კონფიგურაციის ამოხსნამდე არ მოგვიყვანა"
@@ -28,17 +28,17 @@ msgctxt "IspdbProviderLookupJob|"
 msgid "ISPDB provider lookup couldn't find configuration"
 msgstr "ISPDB პროვაიდერის ძებნამ კონფიგურაცია ვერ იპოვა"
 
-#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+#: lib/mxproviderlookupjob.cpp:37 lib/mxproviderlookupjob.cpp:73
 msgctxt "MXProviderLookupJob|"
 msgid "DNS Lookup failed"
 msgstr "DNS ამოხსნა ჩავარდა"
 
-#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+#: lib/mxproviderlookupjob.cpp:45 lib/mxproviderlookupjob.cpp:81
 msgctxt "MXProviderLookupJob|"
 msgid "No MX record found"
 msgstr "MX ჩანაწერი აღმოჩენილი არაა"
 
-#: lib/mxproviderlookupjob.cpp:122
+#: lib/mxproviderlookupjob.cpp:121
 msgctxt "MXProviderLookupJob|"
 msgid "MX provider lookup couldn't resolve any configuration"
 msgstr "MX პროვაიდერის ძებნამ კონფიგურაციამდე არ მოგვიყვანა"

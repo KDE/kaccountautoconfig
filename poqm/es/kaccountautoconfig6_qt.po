@@ -18,7 +18,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 26.08.3\n"
 
-#: lib/emailproviderlookupjob.cpp:37
+#: lib/emailproviderlookupjob.cpp:39
 msgctxt "LookupEmailProviderJob|"
 msgid "Email provider lookup couldn't resolve any configuration"
 msgstr ""
@@ -36,17 +36,17 @@ msgid "ISPDB provider lookup couldn't find configuration"
 msgstr ""
 "La búsqueda del proveedor en ISPDB no ha podido encontrar la configuración"
 
-#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+#: lib/mxproviderlookupjob.cpp:37 lib/mxproviderlookupjob.cpp:73
 msgctxt "MXProviderLookupJob|"
 msgid "DNS Lookup failed"
 msgstr "La búsqueda DNS ha fallado"
 
-#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+#: lib/mxproviderlookupjob.cpp:45 lib/mxproviderlookupjob.cpp:81
 msgctxt "MXProviderLookupJob|"
 msgid "No MX record found"
 msgstr "No se ha encontrado ningún registro MX"
 
-#: lib/mxproviderlookupjob.cpp:122
+#: lib/mxproviderlookupjob.cpp:121
 msgctxt "MXProviderLookupJob|"
 msgid "MX provider lookup couldn't resolve any configuration"
 msgstr ""

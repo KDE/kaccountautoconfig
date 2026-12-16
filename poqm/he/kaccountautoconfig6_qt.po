@@ -14,7 +14,7 @@ msgstr ""
 "n % 10 == 0) ? 2 : 3));\n"
 "X-Generator: Lokalize 26.08.3\n"
 
-#: lib/emailproviderlookupjob.cpp:37
+#: lib/emailproviderlookupjob.cpp:39
 msgctxt "LookupEmailProviderJob|"
 msgid "Email provider lookup couldn't resolve any configuration"
 msgstr "איתור ספק דוא״ל לא הצליח לפתור הגדרות כלשהן"
@@ -29,17 +29,17 @@ msgctxt "IspdbProviderLookupJob|"
 msgid "ISPDB provider lookup couldn't find configuration"
 msgstr "איתור ספק ISPDB לא הצליח לאתר הגדרות"
 
-#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+#: lib/mxproviderlookupjob.cpp:37 lib/mxproviderlookupjob.cpp:73
 msgctxt "MXProviderLookupJob|"
 msgid "DNS Lookup failed"
 msgstr "חיפוש ב־DNS נכשל"
 
-#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+#: lib/mxproviderlookupjob.cpp:45 lib/mxproviderlookupjob.cpp:81
 msgctxt "MXProviderLookupJob|"
 msgid "No MX record found"
 msgstr "לא נמצאו רשומות MX"
 
-#: lib/mxproviderlookupjob.cpp:122
+#: lib/mxproviderlookupjob.cpp:121
 msgctxt "MXProviderLookupJob|"
 msgid "MX provider lookup couldn't resolve any configuration"
 msgstr "איתור ספק MX לא הצליח לפתור הגדרות כלשהן"

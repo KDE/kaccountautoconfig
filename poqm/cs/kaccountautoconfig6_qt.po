@@ -13,7 +13,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 "X-Qt-Contexts: true\n"
 
-#: lib/emailproviderlookupjob.cpp:37
+#: lib/emailproviderlookupjob.cpp:39
 msgctxt "LookupEmailProviderJob|"
 msgid "Email provider lookup couldn't resolve any configuration"
 msgstr ""
@@ -30,17 +30,17 @@ msgctxt "IspdbProviderLookupJob|"
 msgid "ISPDB provider lookup couldn't find configuration"
 msgstr "Vyhledávání poskytovatele v ISPDB nenašlo konfiguraci"
 
-#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+#: lib/mxproviderlookupjob.cpp:37 lib/mxproviderlookupjob.cpp:73
 msgctxt "MXProviderLookupJob|"
 msgid "DNS Lookup failed"
 msgstr "Vyhledávání v DNS se nezdařilo"
 
-#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+#: lib/mxproviderlookupjob.cpp:45 lib/mxproviderlookupjob.cpp:81
 msgctxt "MXProviderLookupJob|"
 msgid "No MX record found"
 msgstr "Nebyl nalezen žádný záznam MX"
 
-#: lib/mxproviderlookupjob.cpp:122
+#: lib/mxproviderlookupjob.cpp:121
 msgctxt "MXProviderLookupJob|"
 msgid "MX provider lookup couldn't resolve any configuration"
 msgstr "Vyhledávání poskytovatele MX nedokázalo zjistit žádnou konfiguraci"

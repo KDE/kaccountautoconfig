@@ -11,7 +11,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Qt-Contexts: true\n"
 
-#: lib/emailproviderlookupjob.cpp:37
+#: lib/emailproviderlookupjob.cpp:39
 msgctxt "LookupEmailProviderJob|"
 msgid "Email provider lookup couldn't resolve any configuration"
 msgstr "E-poçta provayderini qidiriş heç qanday moslamani aniqlay olmadi"
@@ -26,17 +26,17 @@ msgctxt "IspdbProviderLookupJob|"
 msgid "ISPDB provider lookup couldn't find configuration"
 msgstr "ISPDB provayderini qidiriş moslamani topa olmadi"
 
-#: lib/mxproviderlookupjob.cpp:38 lib/mxproviderlookupjob.cpp:74
+#: lib/mxproviderlookupjob.cpp:37 lib/mxproviderlookupjob.cpp:73
 msgctxt "MXProviderLookupJob|"
 msgid "DNS Lookup failed"
 msgstr "DNS qidiruvi muvaffaqiyatsiz tugadi"
 
-#: lib/mxproviderlookupjob.cpp:46 lib/mxproviderlookupjob.cpp:82
+#: lib/mxproviderlookupjob.cpp:45 lib/mxproviderlookupjob.cpp:81
 msgctxt "MXProviderLookupJob|"
 msgid "No MX record found"
 msgstr "MX yozuvi topilmadi"
 
-#: lib/mxproviderlookupjob.cpp:122
+#: lib/mxproviderlookupjob.cpp:121
 msgctxt "MXProviderLookupJob|"
 msgid "MX provider lookup couldn't resolve any configuration"
 msgstr "MX provayderini qidiriş heç qanday moslamani aniqlay olmadi"
