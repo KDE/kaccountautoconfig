@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: none
+# SPDX-FileCopyrightText: 2026 Arnaud Chirat <aci@enioka.com>
 # SPDX-License-Identifier: BSD-3-Clause
 add_library(KF6AccountAutoconfig)
 add_library(KF6::AccountAutoconfig ALIAS KF6AccountAutoconfig)
