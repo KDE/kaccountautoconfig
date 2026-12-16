@@ -6,6 +6,8 @@
 
 #include "kaccountautoconfigjob.h"
 
+#include "kaccountautoconfig_debug.h"
+
 #include "autoconfigparser_p.h"
 #include "autoconfigserverhelper_p.h"
 #include "emailproviderlookupjob_p.h"
@@ -135,7 +137,7 @@ QList<KAccountAutoconfigServer> KAccountAutoconfigJob::servers() const
 void KAccountAutoconfigJob::slotResult(KJob *job)
 {
     if (job && job->error() == NoError) {
-        qWarning() << "Got configuration from provider" << d->m_currentProviderIndex;
+        qCDebug(KACCOUNTAUTOCONFIG_LOG) << "Got configuration from provider" << d->m_currentProviderIndex;
         d->m_providerJob = qobject_cast<LookupProviderJobBase *>(job);
         d->parseServers();
         emitResult();
