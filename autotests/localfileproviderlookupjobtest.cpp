@@ -18,7 +18,6 @@ class LocalFileProviderLookupJobTest : public QObject
 {
     Q_OBJECT
     const QString validEmail = QStringLiteral("test@valid.org");
-    const QString invalidEmail = QStringLiteral("test@invalid.org");
 
     const QString validConfiguration = QDir(QString::fromLatin1(TEST_DATA_DIR)).filePath(QStringLiteral("example.xml"));
     const QString invalidConfiguration = QDir(QString::fromLatin1(TEST_DATA_DIR)).filePath(QStringLiteral("invalid.xml"));

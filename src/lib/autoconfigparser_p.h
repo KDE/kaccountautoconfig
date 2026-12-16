@@ -39,7 +39,7 @@ struct Server {
     QList<Authentication> authentications;
     QString username;
     QString hostname;
-    int port;
+    int port = 0;
     QString socketType;
 
     bool operator==(const Server &other) const = default;

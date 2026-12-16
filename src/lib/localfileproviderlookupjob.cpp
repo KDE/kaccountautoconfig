@@ -26,13 +26,12 @@ void LocalFileProviderLookupJob::lookup()
     const auto subPath = QString("/isp/"_L1 + m_emailDomain + ".xml"_L1);
 
     const auto dirs = QStandardPaths::standardLocations(QStandardPaths::ConfigLocation);
-    for (const auto &dir : dirs) {
-        if (lookupFile(dir + subPath) == NoError) {
-            emitResult();
-            return;
-        }
+    const bool foundFile = std::ranges::any_of(dirs, [this, &subPath](const QString &dir) {
+        return lookupFile(dir + subPath) == NoError;
+    });
+    if (!foundFile) {
+        setError(InvalidConfiguration);
     }
-    setError(InvalidConfiguration);
     emitResult();
 }
 

@@ -68,6 +68,7 @@ public:
      * Accessor to the current email used for lookup.
      */
     [[nodiscard]] QString email() const;
+
     /*!
      * Provides a new email to perform lookup on to \a newEmail
      */

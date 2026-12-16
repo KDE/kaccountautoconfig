@@ -37,7 +37,7 @@ public:
 
     QString m_email;
     QList<KAccountAutoconfigServer> m_servers;
-    LookupProviderJobBase *m_providerJob;
+    LookupProviderJobBase *m_providerJob = nullptr;
     QNetworkAccessManager *m_networkAccessManager;
 
     int m_currentProviderIndex = 0;
