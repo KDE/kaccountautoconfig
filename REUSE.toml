@@ -12,7 +12,7 @@ SPDX-FileCopyrightText = "none"
 SPDX-License-Identifier = "CC0-1.0"
 
 [[annotations]]
-path = ["README.md", "metainfo.yaml", "docs/**", ".gersemirc", "autotests/data/*.xml"]
+path = ["README.md", "metainfo.yaml", "docs/**", ".gersemirc", "autotests/data/*.xml", "cppcheck-suppressions.xml"]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "none"
 SPDX-License-Identifier = "CC0-1.0"

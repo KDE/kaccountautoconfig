@@ -12,3 +12,7 @@ Options:
   enable-lsan: True
   run-installed-library-check-on: ['@all']
   require-passing-tests-on: [ '@all' ]
+  cppcheck-arguments:
+    - --enable=warning,style,performance
+    - --suppress-xml=cppcheck-suppressions.xml
+  require-cppcheck-clean: true

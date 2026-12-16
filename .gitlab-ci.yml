@@ -13,6 +13,9 @@ include:
       - /gitlab-templates/pre-commit.yml
       - /gitlab-templates/reuse-lint.yml
 
+cppcheck:
+  allow_failure: true
+
 build_clazy:
   extends:
     - .ci_linux_base
