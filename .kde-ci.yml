@@ -16,3 +16,4 @@ Options:
     - --enable=warning,style,performance
     - --suppress-xml=cppcheck-suppressions.xml
   require-cppcheck-clean: true
+  enable-ubsan: true
